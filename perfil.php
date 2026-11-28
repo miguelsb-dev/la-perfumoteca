@@ -3,8 +3,6 @@ include 'db.php';
 session_start();
 if (!isset($_SESSION['usuario_id'])) { header("Location: index.php"); exit; }
 
-$conexion = new mysqli("sql102.infinityfree.com", "if0_42018239", "password", "if0_42018239_if0_42018239_perfumes_db");
-$conexion->set_charset("utf8");
 
 if ($conexion->connect_error) die("Error de conexión: " . $conexion->connect_error);
 

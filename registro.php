@@ -1,7 +1,6 @@
 <?php
 include 'db.php';
 session_start();
-$conexion = new mysqli("sql102.infinityfree.com", "if0_42018239", "password", "if0_42018239_if0_42018239_perfumes_db");
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $n = $conexion->real_escape_string($_POST['nombre']);
